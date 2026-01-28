@@ -1,0 +1,5 @@
+{
+  "name": "AHP 决策大师",
+  "description": "专业的层次分析法 (AHP) 计算器，支持多专家决策、实时一致性检验、数据可视化及 AI 辅助决策支持。",
+  "requestFramePermissions": []
+}
